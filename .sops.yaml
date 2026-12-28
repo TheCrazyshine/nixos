@@ -1,0 +1,11 @@
+keys:
+  - &tim age13uc980qergusaqvlvhfnr3jt8ldl3du939fcrcu54rd4x8n0l9ls95w0ru
+  - &admin age156s7puaxvqrjusr2gpcwspau020hmtf8lujtyx43yyk9z6uxqylsrrkv2k
+  - &beluga age1ws9ef5ucffmtfpkdcxp2zfef03pp3zqpwtlxrdex2jsgsxn2wyeskpec56
+creation_rules:
+  - path_regex: secrets[\\/]user\.yaml$
+    key_groups:
+      - age: [ *admin, *beluga ]
+  - path_regex: secrets[\\/]beluga\.yaml$
+    key_groups:
+      - age: [ *admin, *beluga ]
