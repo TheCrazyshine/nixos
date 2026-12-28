@@ -17,6 +17,8 @@
 
     services.openssh.ports = [2200];
 
+    my.tangled.admin-dids = ["did:plc:sajfkkdoabwjojtcmlxoyd5a"];
+
     
   };
 }
