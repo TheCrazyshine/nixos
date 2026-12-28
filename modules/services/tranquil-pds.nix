@@ -36,6 +36,8 @@
           DPOP_SECRET="${config.sops.placeholder.tranquil-pds-dpop-secret}"
           MASTER_KEY="${config.sops.placeholder.tranquil-pds-master-key}"
           DISCORD_BOT_TOKEN=${config.sops.placeholder.tranquil-pds-discord-bot-token}
+          MAIL_SMARTHOST_USERNAME="resend"
+          MAIL_SMARTHOST_PASSWORD="${config.sops.placeholder.tranquil-pds-smtp-password}"
         '';
 
         services.tranquil-pds = {
@@ -49,8 +51,6 @@
               smarthost = {
                 host = "smtp.resend.com";
                 port = 587;
-                username = "resend";
-                password = config.sops.placeholder.tranquil-pds-smtp-password;
               };
             };
           };
