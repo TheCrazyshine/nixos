@@ -5,7 +5,7 @@
       runtimeInputs = [ pkgs.git ];
       text = ''
         flake="''${FLAKE:-$HOME/.nix}"
-        remote="git+https://tangled.org/did:plc:b4bpdmf67tugkzz67h3cdzu6"
+        remote="git+https://github.com/TheCrazyshine/nixos"
 
         if [ "$(uname)" = Darwin ]; then
           rebuild_cmd=darwin-rebuild
