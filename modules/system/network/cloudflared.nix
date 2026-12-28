@@ -1,5 +1,6 @@
 {...}:{
-  flake.nixosModules.cloudflared = {config,...}:{
+  flake.nixosModules.cloudflared = {config,pkgs,...}:{
+    environment.systemPackages = with pkgs; [cloudflared];
     sops.secrets.cloudflared-creds = {};
     services.cloudflared = {
       enable = true;
@@ -8,8 +9,10 @@
           credentialsFile = "${config.sops.secrets.cloudflared-creds.path}";
           default = "http_status:404";
           ingress = {
-            "puffer.dolphinlikes.men" = "http://localhost:3000";
-            "*.puffer.dolphinlikes.men" = "http://localhost:3000";
+            "dolphinlikes.men" = "https://localhost:443";
+            "puffer.dolphinlikes.men" = "https://localhost:443";
+            "*.puffer.dolphinlikes.men" = "https://localhost:443";
+            "seal.dolphinlikes.men" = "https://localhost:443";
           };
         };
       };

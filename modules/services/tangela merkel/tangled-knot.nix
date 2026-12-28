@@ -34,7 +34,7 @@
             };
             atproto.plc_directory = "https://plc.directory";
             lfs.store_path = "/var/lib/knot/lfs";
-            contact.email = "do not dare contact me";
+            
             xrpc = {
               trusted_proxy_header = "x-forwarded-for";
               trusted_proxies = config.my.trustedProxies;
