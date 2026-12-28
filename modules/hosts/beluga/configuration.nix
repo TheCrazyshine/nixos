@@ -15,6 +15,8 @@
    # Configure Caddy
     my.caddy.acmeEmail = "matsyukandrej@gmail.com";
 
+    services.openssh.ports = [2200];
+
     
   };
 }
