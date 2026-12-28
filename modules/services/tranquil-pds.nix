@@ -29,6 +29,7 @@
         sops.secrets.tranquil-pds-dpop-secret = { };
         sops.secrets.tranquil-pds-master-key = { };
         sops.secrets.tranquil-pds-discord-bot-token = { };
+        sops.secrets.tranquil-pds-smtp-password = { };
 
         sops.templates.tranquil-pds.content = ''
           JWT_SECRET="${config.sops.placeholder.tranquil-pds-jwt-secret}"
