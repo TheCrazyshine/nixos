@@ -14,5 +14,12 @@
 
    # Configure Caddy
     my.caddy.acmeEmail = "matsyukandrej@gmail.com";
+
+    my.caddy-edge.onDemand = {
+      ask = "https://puffer.dolphinlikes.men/.well-known/caddy/ask";
+      proxies = {
+        "*.puffer" = "localhost:3000";
+      };
+    };
   };
 }

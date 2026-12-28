@@ -5,10 +5,11 @@
   ...
 }:
 {
-  flake.nixosModules.caddy = moduleWithSystem (
+  flake.nixosModules.caddy-internal = moduleWithSystem (
     { pkgs, ... }: { config, ... }: {
+      imports = [ self.nixosModules.caddy ];
+
       options.my = {
-        caddy.acmeEmail = lib.mkOption { type = lib.types.str; };
         proxy = lib.mkOption {
           default = { };
           type = lib.types.attrsOf (
@@ -33,8 +34,6 @@
 
       config = {
         services.caddy = {
-          enable = true;
-          email = config.my.caddy.acmeEmail;
           package = pkgs.caddy.withPlugins {
             plugins = [ "github.com/caddy-dns/cloudflare@v0.2.4" ];
             hash = "sha256-i43rOra4tvTQJzl9Zw+yQTLYwt37XxJWzsU9YG9Jev8=";
@@ -53,7 +52,7 @@
                 upstream = "reverse_proxy 127.0.0.1:${toString svc.port}";
               in
               {
-                "${subdomain}.${domain}".extraConfig = ''
+                "${subdomain}.internal.${domain}, ${subdomain}.local.${domain}".extraConfig = ''
                   tls { dns cloudflare {env.CF_API_TOKEN} }
                   ${upstream}
                 '';
@@ -66,7 +65,7 @@
         };
 
         sops.secrets."caddy-env" = { };
-        networking.firewall.allowedTCPPorts = [ 80 443 ];
+        networking.firewall.allowedTCPPorts = [ 443 ];
       };
     }
   );
