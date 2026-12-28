@@ -4,6 +4,7 @@
       belugaConfiguration
       system-server
       caddy
+      tranquil-pds
     ];
   };
 }

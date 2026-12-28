@@ -7,6 +7,9 @@
         "fcf08a62-af7c-4267-88a2-c482990a6c75" = {
           credentialsFile = "${config.sops.secrets.cloudflared-creds.path}";
           default = "http_status:404";
+          ingress = {
+            "puffer.dolphinlikes.men" = "http://localhost:3000";
+          };
         };
       };
     };
