@@ -9,6 +9,7 @@
           default = "http_status:404";
           ingress = {
             "puffer.dolphinlikes.men" = "http://localhost:3000";
+            "*.puffer.dolphinlikes.men" = "http://localhost:3000";
           };
         };
       };
