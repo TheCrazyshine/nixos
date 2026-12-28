@@ -9,10 +9,10 @@
           credentialsFile = "${config.sops.secrets.cloudflared-creds.path}";
           default = "http_status:404";
           ingress = {
-            "dolphinlikes.men" = "https://localhost:443";
-            "puffer.dolphinlikes.men" = "https://localhost:443";
-            "*.puffer.dolphinlikes.men" = "https://localhost:443";
-            "seal.dolphinlikes.men" = "https://localhost:443";
+            "dolphinlikes.men" = "http://localhost:443";
+            "puffer.dolphinlikes.men" = "http://localhost:443";
+            "*.puffer.dolphinlikes.men" = "http://localhost:443";
+            "seal.dolphinlikes.men" = "http://localhost:443";
           };
         };
       };
