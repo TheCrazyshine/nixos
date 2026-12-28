@@ -4,7 +4,6 @@
       belugaConfiguration
       system-server
       caddy
-      git-mirror
     ];
   };
 }
