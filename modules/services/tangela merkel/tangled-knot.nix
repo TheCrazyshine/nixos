@@ -27,6 +27,7 @@
           enable = true;
           environmentFile = config.sops.templates.tangled.path;
           settings = {
+            git.object_format = "sha1";
             server = {
               hostname = "${subdomain}.${domain}";
               admins = config.my.tangled.admin-dids;
