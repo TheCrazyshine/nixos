@@ -49,7 +49,7 @@
                 host = "smtp.resend.com";
                 port = 587;
                 username = "resend";
-                password = sops.secrets.tranquil-pds-smtp-password.path;
+                password = config.sops.secrets.tranquil-pds-smtp-password.path;
               };
             };
           };
