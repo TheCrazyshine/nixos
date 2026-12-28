@@ -43,8 +43,14 @@
           settings = {
             server.hostname = "${subdomain}.${domain}";
             email = {
-              from_address = "${email-address-name}@${subdomain}.${domain}";
+              from_address = "${email-address-name}@${domain}";
               from_name = email-display-name;
+              smarthost = {
+                host = "smtp.resend.com";
+                port = 587;
+                username = "resend";
+                password = sops.secrets.tranquil-pds-smtp-password.path;
+              };
             };
           };
           environmentFiles = [ config.sops.templates.tranquil-pds.path ];
