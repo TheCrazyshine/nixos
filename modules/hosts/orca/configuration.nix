@@ -34,7 +34,7 @@ in
       ];
     };
 
-    swapDevices = [ { device = "/swapfile"; size = 4096; } ];
-    zramSwap.enable = true;
+    swapDevices = [ { device = "/swap/swapfile"; size = 4096; } ];
+    
   };
 }
