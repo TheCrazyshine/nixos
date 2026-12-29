@@ -37,6 +37,12 @@
       options = [ "fmask=0022" "dmask=0022" ];
     };
 
+  fileSystems."/swap" =
+    { device = "/dev/disk/by-uuid/87fd3f9b-29a4-496f-936e-f12fdf80392d";
+      fsType = "btrfs";
+      options = [ "subvol=swap" ];
+    };
+
   swapDevices = [ ];
 
   nixpkgs.hostPlatform = lib.mkDefault "x86_64-linux";
