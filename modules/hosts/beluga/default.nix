@@ -3,7 +3,6 @@
     modules = with self.nixosModules; [
       belugaConfiguration
       system-server
-      caddy-edge
       caddy-internal
       tranquil-pds
       tangled-knot
