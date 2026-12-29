@@ -31,7 +31,7 @@
             server = {
               hostname = "${subdomain}.${domain}";
               admins = config.my.tangled.admin-dids;
-              ssh_listen_addr = "0.0.0.0:22";
+              ssh_listen_addr = "0.0.0.0:2222";
             };
             atproto.plc_directory = "https://plc.directory";
             lfs.store_path = "/var/lib/knot/lfs";

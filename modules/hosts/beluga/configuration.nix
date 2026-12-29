@@ -5,6 +5,7 @@
     networking.hostName = "beluga";
     my.domain = "dolphinlikes.men";
     my.trustedProxies = [
+      "100.121.4.11"
       "127.0.0.1"
       "::1"
     ];
@@ -12,13 +13,10 @@
     # Setup SOPS to point to the actual file
     sops.defaultSopsFile = "${self}/secrets/beluga.yaml";
 
-   # Configure Caddy
+    # Configure Caddy
     my.caddy.acmeEmail = "matsyukandrej@gmail.com";
 
-    services.openssh.ports = [2200];
-
+    # Setup Tangled Knot
     my.tangled.admin-dids = ["did:plc:sajfkkdoabwjojtcmlxoyd5a"];
-
-    
   };
 }

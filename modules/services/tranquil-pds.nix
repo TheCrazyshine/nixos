@@ -59,12 +59,7 @@
 
         # Reverse proxy setup
         my.proxy.${subdomain}.port = config.services.tranquil-pds.settings.server.port;
-        my.caddy-edge.onDemand = {
-          ask = "https://${subdomain}.${domain}/.well-known/caddy/ask";
-          proxies = {
-            "*.${subdomain}" = "localhost:${toString config.services.tranquil-pds.settings.server.port}";
-          };
-        };
+        my.proxy."*.${subdomain}".port = config.services.tranquil-pds.settings.server.port;
       };
   };
 }
