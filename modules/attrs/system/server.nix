@@ -6,6 +6,5 @@
     tailscale
     domain
     trusted-proxies
-    cloudflared
   ];
 }

@@ -5,5 +5,6 @@
     git
     fastfetch
     starship
+    nixowos
   ];
 }
