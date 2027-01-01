@@ -6,6 +6,7 @@
       caddy-internal
       tranquil-pds
       tangled-knot
+      tangled-spindle
     ];
   };
 }

@@ -6,6 +6,7 @@
     my.domain = "dolphinlikes.men";
     my.trustedProxies = [
       "100.121.4.11"
+      "100.104.150.67"
       "127.0.0.1"
       "::1"
     ];

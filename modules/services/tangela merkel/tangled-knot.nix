@@ -18,6 +18,10 @@
         subdomain = config.my.tangled.subdomain;
       in
       {
+        my.tangled.knot.admin-dids = lib.optional (
+          options.my.tangled ? spindle
+        ) config.my.tangled.spindle.owner-did;
+        
         sops.secrets.tangled-knot-master-key = { };
         sops.templates.tangled.content = ''
           KNOT_MASTER_KEY="${config.sops.placeholder.tangled-knot-master-key}"
