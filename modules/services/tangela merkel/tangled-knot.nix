@@ -2,7 +2,7 @@
   flake.nixosModules.tangled-knot = { config, options, ... }: {
     imports = [ inputs.tangled.nixosModules.knot-rs ];
 
-    options.my.tangled = {
+    options.my.tangled.knot = {
       subdomain = lib.mkOption {
         type = lib.types.str;
         default = "seal";
@@ -34,7 +34,7 @@
             git.object_format = "sha1";
             server = {
               hostname = "${subdomain}.${domain}";
-              admins = config.my.tangled.admin-dids;
+              admins = config.my.tangled.knot.admin-dids;
               ssh_listen_addr = "0.0.0.0:2222";
             };
             atproto.plc_directory = "https://plc.directory";
