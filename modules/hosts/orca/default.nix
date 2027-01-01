@@ -5,6 +5,7 @@
       system-server
       caddy-edge
       tangled-edge
+      gatus
     ];
   };
 }
