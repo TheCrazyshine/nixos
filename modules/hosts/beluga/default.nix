@@ -7,6 +7,7 @@
       tranquil-pds
       tangled-knot
       tangled-spindle
+      beszel-hub
     ];
   };
 }
