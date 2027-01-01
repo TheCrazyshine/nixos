@@ -15,7 +15,7 @@
     config =
       let
         domain = config.my.domain;
-        subdomain = config.my.tangled.subdomain;
+        subdomain = config.my.tangled.knot.subdomain;
       in
       {
         my.tangled.knot.admin-dids = lib.optional (
