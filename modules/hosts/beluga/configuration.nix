@@ -18,6 +18,6 @@
     my.caddy.acmeEmail = "matsyukandrej@gmail.com";
 
     # Setup Tangled Knot
-    my.tangled.admin-dids = ["did:plc:sajfkkdoabwjojtcmlxoyd5a"];
+    my.tangled.spindle.owner-did = "did:plc:sajfkkdoabwjojtcmlxoyd5a";
   };
 }
