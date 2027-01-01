@@ -6,6 +6,7 @@
       caddy-edge
       tangled-edge
       gatus
+      beszel-agent
     ];
   };
 }

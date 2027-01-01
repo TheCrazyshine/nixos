@@ -8,6 +8,7 @@
       tangled-knot
       tangled-spindle
       beszel-hub
+      beszel-agent
     ];
   };
 }
