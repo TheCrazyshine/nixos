@@ -15,6 +15,7 @@ in
     my.caddy-edge.proxies = {
       puffer = "beluga:80";
       seal = "beluga:80";
+      dugong = "beluga:80";
     };
 
     my.caddy-edge.onDemand = {
