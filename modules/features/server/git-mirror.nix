@@ -11,6 +11,7 @@
       cfg = config.my.git-mirror;
       knownHosts = pkgs.writeText "github-known-hosts" ''
         github.com ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIOMqqnkVzrm0SdG6UOoqKLsabgH5C9okWi0dh2l9GKJl
+        seal.dolphinlikes.men ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAII/VWSZ7UfXAUoLYTxzzoTA/vedpVWxIKDviLNNYDtFA
       '';
     in
     {

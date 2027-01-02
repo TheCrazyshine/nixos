@@ -27,11 +27,11 @@
         to = "git@github.com:TheCrazyshine/nixos.git";
       };
       solar-transmutation = {
-        from = "https://seal.dolphinlikes.men/did:plc:mxvsw6viva5pcnboojtbvnrq";
+        from = "dolphinlikes.men@seal.dolphinlikes.men:did:plc:mxvsw6viva5pcnboojtbvnrq";
         to = "git@github.com:TheCrazyshine/solar-transmutation.git";
       };
       project-zero-sum = {
-        from = "https://seal.dolphinlikes.men/did:plc:zlj4lcskswekogoe6ixlp56r";
+        from = "dolphinlikes.men@seal.dolphinlikes.men:did:plc:zlj4lcskswekogoe6ixlp56r";
         to = "git@github.com:Broken-Fin-Studio/project-zero-sum.git";
       };
 
