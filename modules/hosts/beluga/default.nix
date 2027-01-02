@@ -9,6 +9,7 @@
       tangled-spindle
       beszel-hub
       beszel-agent
+      git-mirror
     ];
   };
 }

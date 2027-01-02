@@ -19,5 +19,22 @@
 
     # Setup Tangled Knot
     my.tangled.spindle.owner-did = "did:plc:sajfkkdoabwjojtcmlxoyd5a";
+
+    # Git Mirror
+    my.git-mirror.repos = {
+      nixos = {
+        from = "https://tangled.org/did:plc:3md6wll6lwvne3qqjy5b5gvb";
+        to = "git@github.com:TheCrazyshine/nixos.git";
+      };
+      solar-transmutation = {
+        from = "https://seal.dolphinlikes.men/did:plc:mxvsw6viva5pcnboojtbvnrq";
+        to = "git@github.com:TheCrazyshine/solar-transmutation.git";
+      };
+      project-zero-sum = {
+        from = "https://seal.dolphinlikes.men/did:plc:zlj4lcskswekogoe6ixlp56r";
+        to = "git@github.com:Broken-Fin-Studio/project-zero-sum.git";
+      };
+
+    };
   };
 }
